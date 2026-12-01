@@ -22,6 +22,7 @@ const EMPLOYEES = {
   '918778274487': { name: 'Rasheed', tab: 'RAS' },
   '917397504192': { name: 'Jaffer', tab: 'JAF' },
   '919042084992': { name: 'Harris', tab: 'HAR' },
+  '919788774441': { name: 'Sanjay', tab: 'SAN' },
 };
 
 const COLUMN_MAP = {
